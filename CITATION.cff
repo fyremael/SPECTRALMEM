@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use SPECTRALMEM, please cite this repository."
+title: "SPECTRALMEM: Spectrally Gapped Memory Writing as Controlled Geometric Deformation"
+authors:
+  - name: "Grand Challenge Labs"
+version: 0.1.0
+date-released: 2026-05-16
+repository-code: "https://github.com/fyremael/SPECTRALMEM"
+license: Apache-2.0
+keywords:
+  - machine learning
+  - memory
+  - spectral gap
+  - transformer
+  - information geometry
+  - machine unlearning
